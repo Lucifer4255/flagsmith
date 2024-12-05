@@ -3,11 +3,9 @@ venv
 .venv
 *.pyc
 .idea
-.vscode
 *.log
 checkstyle.txt
 .python-version
-.env*
 !.env-local
 !.env-ci
 .direnv
@@ -23,3 +21,5 @@ src/CI_COMMIT_SHA
 .DS_Store
 .idea
 *.iml
+config.bat
+node_modules
